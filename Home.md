@@ -6,9 +6,12 @@ The longterm purpose of the website is to:
 * provide useful information to TIME community members
 * connect TIME community members
 * increase the number of TIME community members
+* develop "creatives community" open source website that can be forked and used around the USA and globally 
+
 The short term method of collaborating on the alpha website development is:
-* primarily work and progress asynchronously (only meet occasion
+* primarily work remotely and progress asynchronously (only meet occasionally in-person)
 * use GitHub and issues
+* recruit additional team members
 
 ### Project Stack / Tech Tools
 * Python 3.5.1
