@@ -15,7 +15,6 @@ The short term method of collaborating on the alpha website development is:
 
 ### Project Stack / Tech Tools
 * Python 3.5.1
-* urllib
 * Flask 0.10.x
 * Bootstrap 3.3.6
 * AngularJS 1.4.x
