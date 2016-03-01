@@ -8,8 +8,15 @@
 * Need to check account for SSH keys, https://help.github.com/articles/checking-for-existing-ssh-keys/ (should be none), then generate keys and add to account, then follow other steps on timewebsite read.me
 * Review read.me page and do a couple pull requests
 * Review timewebsite issues and comment
+* Long term work for bwaldron:
+** Content creation, esp blog posts
+** Site testing
+** User recruiting
+** Develop process for finding relevant events to list on site
+** Develop list of TIME organizations, primarily in NE Wisc
 
 ### Website design issues
 * For site v.0.1, users can create a Users Gallery entry (photo and tags/sentence?) (with a user email and simple password?) or a site admin can create a Users Gallery entry (no photo, but tags/sentence) if they have documented permission (opt-in) from that person.
+* For more background re v.0.1 design, see Gdoc https://docs.google.com/document/d/1aWFLpeRW_zxeMLltJug0iMrFdKBHuiwIc-4_HB2F04g/
 
 
