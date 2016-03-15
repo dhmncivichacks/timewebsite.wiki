@@ -7,3 +7,8 @@ NEWCodeCamp presentation materials:
 * https://github.com/jptacek/NewDug2016
 * https://github.com/panmanphil/introduction-to-docker
 * https://github.com/matteverson/securing-devops-2016
+
+## Future Blog Posts
+* What Is The TIME Community
+* Benefits Of A Well-Connected Regional TIME Community
+* Why NE Wisconsin Needs A TIME Community Website
