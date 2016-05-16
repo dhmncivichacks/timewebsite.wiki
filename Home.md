@@ -13,7 +13,7 @@ The short term method of collaborating on the alpha website development is:
 * use GitHub and issues
 * recruit additional team members
 
-### Project Stack / Tech Tools
+### Project Stack / Tech Tools (most of these are handled by using docker)
 * Python 3.5.1
 * Flask 0.10.x
 * Bootstrap 3.3.6
